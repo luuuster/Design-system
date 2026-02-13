@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: #171717;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* ===================== Design System Tokens ===================== */
+
+  /* Primary (brand) */
+  --color-primary-10: #FFF0F3;
+  --color-primary-20: #FFD6E0;
+  --color-primary-30: #FFADC2;
+  --color-primary-40: #FF85A3;
+  --color-primary-50: #FF3366;
+  --color-primary-60: #E62E5C;
+  --color-primary-70: #CC2952;
+  --color-primary-80: #991F3D;
+  --color-primary-90: #661429;
+
+  /* Secondary */
+  --color-secondary-10: #F5F5F5;
+  --color-secondary-20: #E0E0E0;
+  --color-secondary-30: #BDBDBD;
+  --color-secondary-40: #9E9E9E;
+  --color-secondary-50: #1A1A1A;
+  --color-secondary-60: #333333;
+  --color-secondary-70: #141414;
+  --color-secondary-80: #0A0A0A;
+  --color-secondary-90: #000000;
+
+  /* Destructive */
+  --color-destructive-10: #FFF5F5;
+  --color-destructive-20: #FFE0E0;
+  --color-destructive-30: #FFB3B3;
+  --color-destructive-40: #FF8080;
+  --color-destructive-50: #EF4444;
+  --color-destructive-60: #DC2626;
+  --color-destructive-70: #B91C1C;
+  --color-destructive-80: #991B1B;
+  --color-destructive-90: #7F1D1D;
+
+  /* ===================== Border Radius ===================== */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
